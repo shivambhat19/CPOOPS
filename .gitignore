@@ -1,0 +1,15 @@
+# Build artifacts & compiled binaries
+build/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+
+# Local save / runtime files
+survival_record.txt
+
+# Editor / IDE metadata
+.vscode/
+.vs/
+*.user
